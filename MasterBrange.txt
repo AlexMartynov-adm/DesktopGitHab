@@ -1,1 +1,2 @@
 this text is master
+Это новый текскт из ветки bugFix
